@@ -67,10 +67,24 @@ footer{padding-top:28px;padding-bottom:28px;font-size:.85rem}
  footer{padding-bottom:108px}
  .bar{display:block;position:fixed;left:14px;right:14px;bottom:14px;z-index:30;transition:transform .35s,visibility .35s}.bar .pill{display:flex;min-height:56px}.bar.off{transform:translateY(150%);visibility:hidden}
 }
-.breath{position:relative;justify-self:center;width:min(100%,560px);aspect-ratio:1}
-.breath b{position:absolute;inset:calc(var(--i) * 11%);border-radius:50%;border:1px solid color-mix(in srgb,var(--p) 26%,transparent);background:color-mix(in srgb,var(--p) 5%,transparent);animation:breath 10s ease-in-out infinite;animation-delay:calc(var(--i) * .35s)}
-@keyframes breath{0%,100%{transform:scale(.9)}45%,55%{transform:scale(1.04)}}
-.hero .ecg{position:absolute;left:48%;right:0;top:50%;height:110px;margin-top:-70px;z-index:1}
+.steth{justify-self:center;width:min(100%,600px)}
+.steth svg{display:block;width:100%;height:auto;overflow:visible}
+.steth path,.steth .rim{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.steth .metal{stroke:color-mix(in srgb,var(--ink) 42%,var(--white));stroke-width:9}
+.steth .tube{stroke:var(--deep);stroke-width:17}
+.steth .tip,.steth .yoke{fill:var(--deep)}
+.steth .disc{fill:var(--white)}.steth .rim{stroke:var(--deep);stroke-width:13}
+.steth .in{fill:color-mix(in srgb,var(--p) 14%,var(--white));stroke:var(--p);stroke-width:2}
+.steth .beatline{stroke:var(--p);stroke-width:3}
+.steth .run{stroke:var(--deep);stroke-width:6;stroke-dasharray:4 200;stroke-dashoffset:4;opacity:0;animation:run 2.6s linear 4s infinite}
+@keyframes run{0%{opacity:1;stroke-dashoffset:4}85%{opacity:1;stroke-dashoffset:-100}86%,100%{opacity:0;stroke-dashoffset:-100}}
+.steth .d{stroke-dasharray:1 2;animation:draw var(--t) ease-in-out var(--w) backwards}
+@keyframes draw{from{stroke-dashoffset:1;opacity:0}5%{opacity:1}to{stroke-dashoffset:0}}
+.steth .chest{transform-origin:150px 420px;animation:thump 1.3s ease-out 4s infinite}
+@keyframes thump{0%,40%,100%{transform:scale(1)}10%{transform:scale(1.07)}20%{transform:scale(1)}28%{transform:scale(1.04)}}
+.steth .ring{fill:color-mix(in srgb,var(--p) 5%,transparent);stroke:color-mix(in srgb,var(--p) 24%,transparent);transform-origin:150px 420px;animation:breath 10s ease-in-out infinite}
+.steth .r2{animation-delay:.5s}
+@keyframes breath{0%,100%{transform:scale(.9)}45%,55%{transform:scale(1.05)}}
 .ecg{height:110px;position:relative}
 .ecg svg{display:block;width:100%;height:100%;overflow:visible}
 .ecg path{fill:none;stroke:var(--p);stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round}
@@ -80,8 +94,7 @@ footer{padding-top:28px;padding-bottom:28px;font-size:.85rem}
 main>section>.ecg{margin:calc(-1 * clamp(64px,8vw,120px) + 8px) calc(-1 * var(--pad)) 20px}
 main>section.end .ecg path{stroke:var(--white)}main>section.end .ecg i{background:var(--white)}
 @media(max-width:860px){
- .breath{width:64%;margin:0 auto}
- .hero .ecg{position:relative;left:auto;right:auto;top:auto;margin:calc(-32% - 68px) calc(-1 * var(--pad)) calc(32% - 42px);order:0}
+ .steth{order:-1;width:min(86%,330px);margin:0 auto}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
@@ -105,7 +118,16 @@ main>section.end .ecg path{stroke:var(--white)}main>section.end .ecg i{backgroun
     <p class="now" hidden></p>
     <p class="demo"><span data-l="el">Δείγμα σελίδας. Ονόματα, υπηρεσίες, βιογραφικά, τιμές, ωράριο και στοιχεία επικοινωνίας είναι παραδείγματα.</span><span data-l="en">Sample page. Names, services, bios, fees, hours and contact details are examples.</span></p>
   </div>
-  <div class="breath" aria-hidden="true"><b style="--i:0"></b><b style="--i:1"></b><b style="--i:2"></b><b style="--i:3"></b></div><div class="ecg" aria-hidden="true"><svg viewBox="0 0 1200 110" preserveAspectRatio="none"><path pathLength="1" d="M0 70H150l12-9 12 9h14l8 10 14-66 15 84 11-28h20q17-24 34 0H1200"/></svg><i></i></div>
+  <div class="steth" aria-hidden="true"><svg viewBox="0 0 600 500">
+<circle class="ring" cx="150" cy="420" r="86"/><circle class="ring r2" cx="150" cy="420" r="124"/>
+<path class="d metal" pathLength="1" style="--w:0s;--t:.9s" d="M338 34C300 40 292 74 300 112C312 170 368 176 400 214"/>
+<path class="d metal" pathLength="1" style="--w:0s;--t:.9s" d="M462 34C500 40 508 74 500 112C488 170 432 176 400 214"/>
+<ellipse class="tip" cx="343" cy="33" rx="17" ry="11" transform="rotate(-12 343 33)"/><ellipse class="tip" cx="457" cy="33" rx="17" ry="11" transform="rotate(12 457 33)"/>
+<path class="d tube" pathLength="1" style="--w:.7s;--t:1.3s" d="M400 214C404 292 366 330 310 318C248 302 150 270 150 362"/>
+<circle class="yoke" cx="400" cy="214" r="11"/>
+<g class="chest"><circle class="disc" cx="150" cy="420" r="56"/><circle class="d rim" pathLength="1" style="--w:1.8s;--t:.7s" cx="150" cy="420" r="56"/><circle class="in" cx="150" cy="420" r="37"/></g>
+<path class="d beatline" pathLength="1" style="--w:2.3s;--t:1.7s" d="M205 420H288l12-9 12 9h14l8 10 14-66 15 84 11-28h20q17-24 34 0H760"/><path class="run" pathLength="100" d="M205 420H288l12-9 12 9h14l8 10 14-66 15 84 11-28h20q17-24 34 0H760"/>
+</svg></div>
 </header>
 <main>
 <section id="services" class="tint"><div class="ecg" aria-hidden="true"><svg viewBox="0 0 1200 110" preserveAspectRatio="none"><path pathLength="1" d="M0 70H150l12-9 12 9h14l8 10 14-66 15 84 11-28h20q17-24 34 0H1200"/></svg><i></i></div><div class="head rv"><p class="eye"><span data-l="el">Υπηρεσίες</span><span data-l="en">Services</span></p><h2><span data-l="el">Σε τι μπορούμε να βοηθήσουμε</span><span data-l="en">How we can help</span></h2></div><ul class="cards">
@@ -161,10 +183,9 @@ if(rows.length){status();setInterval(status,6e4)}
 var T={el:document.title,en:$('.mark [data-l=en]').textContent+', '+$('h1 [data-l=en]').textContent};
 $('.lang').addEventListener('click',function(){R.lang=en()?'el':'en';document.title=T[R.lang];if(rows.length)status();top()});
 
-var waves=$$('.ecg').map(function(el){return{el:el,svg:el.firstElementChild,path:el.querySelector('path'),dot:el.querySelector('i'),hero:!!el.closest('.hero'),p:0}});
+var waves=$$('.ecg').map(function(el){return{el:el,svg:el.firstElementChild,path:el.querySelector('path'),dot:el.querySelector('i'),p:0}});
 function shape(w){var el=w.el,W=el.clientWidth,h=110,y=70,pad=Math.max(22,Math.min(88,innerWidth*.05));
- /* on wide screens the hero spike sits inside the circles */
- var x=pad+10;if(w.hero){var c=$('.breath').getBoundingClientRect();x=c.left+c.width/2-el.getBoundingClientRect().left-60}
+ var x=pad+10;
  w.svg.setAttribute('viewBox','0 0 '+W+' '+h);
  w.path.setAttribute('d','M0 '+y+'H'+x+'l12-9 12 9h14l8 10 14-66 15 84 11-28h20q17-24 34 0H'+W);
  w.len=w.path.getTotalLength();
@@ -178,10 +199,8 @@ function paint(w,p){w.p=p;w.path.style.strokeDasharray='1 1';w.path.style.stroke
 waves.forEach(shape);
 if(calm){waves.forEach(function(w){w.path.style.strokeDasharray='none'});addEventListener('resize',function(){waves.forEach(shape)})}
 else{
- var draw=function(){waves.forEach(function(w){if(w.hero)return;var r=w.el.getBoundingClientRect();paint(w,Math.max(0,Math.min(1,(innerHeight*.96-r.top)/(innerHeight*.5))))})};
+ var draw=function(){waves.forEach(function(w){var r=w.el.getBoundingClientRect();paint(w,Math.max(0,Math.min(1,(innerHeight*.96-r.top)/(innerHeight*.5))))})};
  draw();
- var h=waves.filter(function(w){return w.hero})[0],t0;
- if(h){paint(h,0);requestAnimationFrame(function step(t){t0=t0||t;var p=Math.min(1,(t-t0)/2200);paint(h,p);if(p<1)requestAnimationFrame(step)})}
  addEventListener('scroll',draw,{passive:true});
  addEventListener('resize',function(){waves.forEach(shape);waves.forEach(function(w){paint(w,w.p)});draw()});
 }
