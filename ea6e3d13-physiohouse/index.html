@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="el">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Physiohouse, Φυσιοθεραπεία στη Λεμεσό</title>
+<meta name="description" content="Φυσιοθεραπεία στη Λεμεσό. +357 99 852442">
+<link rel="preload" href="assets/commissioner-greek.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/commissioner-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:C;src:url(assets/commissioner-latin.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+20AC}
+@font-face{font-family:C;src:url(assets/commissioner-greek.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0370-03FF,U+1F00-1FFF}
+:root{--white:#fff;--paper:#f4f6f6;--p:#1f5c8b;--ink:#111716;--pad:clamp(22px,5vw,88px);--top:0px}
+
+:root{--deep:color-mix(in srgb,var(--p) 70%,#000);--soft:color-mix(in srgb,var(--p) 9%,var(--white));--line:color-mix(in srgb,var(--ink) 11%,transparent)}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{font:330 17px/1.65 C,"Segoe UI",sans-serif;color:var(--ink);background:var(--white);overflow-x:clip}
+html[lang=el] [data-l=en],html[lang=en] [data-l=el]{display:none!important}
+a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}
+:focus-visible{outline:2px solid var(--deep);outline-offset:4px}
+h1,h2,.thin{font-weight:220;letter-spacing:-.035em;line-height:1.06;text-wrap:balance;overflow-wrap:break-word}
+h1{font-size:clamp(2.7rem,6vw,6rem)}h2{font-size:clamp(2.1rem,4.2vw,4rem)}h3{font-weight:340;font-size:1.3rem;letter-spacing:-.015em;line-height:1.25;overflow-wrap:break-word}
+.eye{font-size:11px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:var(--deep);line-height:1.8}
+.ex{display:inline-block;font-style:normal;font-size:10px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;border:1px dashed currentColor;border-radius:4px;padding:0 6px;margin-left:10px;vertical-align:middle;line-height:1.9;white-space:nowrap}
+.pill{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 30px;border:1px solid color-mix(in srgb,var(--ink) 34%,transparent);border-radius:99px;font-weight:400;transition:background .3s,color .3s,border-color .3s;white-space:nowrap}
+.pill:hover,.pill.full{background:var(--deep);border-color:var(--deep);color:var(--white)}.pill.full:hover{background:var(--ink);border-color:var(--ink)}
+nav{position:fixed;top:var(--top);left:0;right:0;z-index:20;display:flex;align-items:center;gap:clamp(14px,2.6vw,40px);padding:14px var(--pad);background:color-mix(in srgb,var(--white) 90%,transparent);backdrop-filter:blur(12px)}
+nav .mark{margin-right:auto;font-weight:300;font-size:1.15rem;line-height:1.25;min-width:0}
+nav a.l{font-size:.93rem}nav a.l:hover{color:var(--deep)}nav .pill{min-height:44px;padding:0 22px;font-size:.93rem}.lang{min-height:44px;min-width:44px;font-size:.93rem}
+.hero{position:relative;overflow:hidden;min-height:calc(100svh - var(--top));display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:30px;padding:100px var(--pad) 80px}
+.hero h1{margin:20px 0 24px}.hero .lede{max-width:32em;font-size:1.12rem}.copy{position:relative;z-index:2}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:36px}
+.demo{margin-top:18px;max-width:34em;font-size:.85rem;border:1px dashed color-mix(in srgb,var(--ink) 40%,transparent);border-radius:10px;padding:8px 12px}
+.now{display:flex;align-items:center;gap:10px;margin-top:24px;font-size:.93rem}.now[hidden]{display:none}.now::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--p);box-shadow:0 0 0 5px var(--soft)}.now.shut::before{background:none;border:1px solid var(--ink);box-shadow:none}
+main>section{scroll-margin-top:calc(var(--top) + 62px)}
+main>section,footer{position:relative;padding:clamp(64px,8vw,120px) var(--pad)}
+main>section.tint{background:var(--soft)}
+.head{margin-bottom:52px;max-width:760px}.head h2{margin-top:14px}
+.cards{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(250px,100%),1fr));gap:16px}
+.cards li{border:1px solid var(--line);border-radius:18px;background:var(--white);padding:26px 24px 28px;min-height:150px}
+.cards h3{margin-bottom:10px}.cards p{font-size:.98rem}
+.rows{list-style:none;padding:0;border-bottom:1px solid var(--line);max-width:980px}
+.rows li{border-top:1px solid var(--line);padding:22px 0;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:8px 32px}
+.people{max-width:860px;list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:48px 40px}
+.people li{border-top:1px solid color-mix(in srgb,var(--ink) 22%,transparent);padding-top:24px}
+.ph{position:relative;overflow:hidden;background:var(--soft);border:1px solid var(--line);border-radius:14px}
+.ph svg{position:absolute;left:8%;right:8%;bottom:0;width:84%;height:80%;fill:color-mix(in srgb,var(--p) 30%,var(--white))}
+.ph>span{position:absolute;left:12px;top:12px;font-size:.8rem;font-weight:500;color:var(--deep);background:var(--white);border-radius:99px;padding:2px 12px}
+.people .face{aspect-ratio:1;max-width:400px;margin-bottom:22px}
+.teamimg{display:block;width:100%;max-width:860px;aspect-ratio:2/1;object-fit:cover;border-radius:14px;margin-bottom:48px}
+.people.blank{grid-template-columns:repeat(3,1fr);gap:14px}.people.blank li{border:0;padding:0}.people.blank .face{margin:0}.people.blank .face span{left:6px;top:6px;padding:3px 7px;font-size:.7rem;letter-spacing:0}
+.people img{width:100%;aspect-ratio:4/5;object-fit:cover;margin-bottom:22px;border-radius:14px}
+.people h3{font-size:1.6rem;font-weight:260;margin:6px 0 12px}.people .lg{margin-top:12px;font-size:.93rem}
+.split{display:grid;grid-template-columns:5fr 7fr;gap:40px 60px;align-items:start}.split .head{margin:0}
+.hrs{list-style:none;padding:0;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}
+.hrs li{display:flex;justify-content:space-between;gap:20px;border-top:1px solid var(--line);padding:16px 12px}
+.hrs li span:last-child{text-align:right;white-space:pre-line}.hrs li.today{background:var(--soft);font-weight:500}
+main>section.end{background:var(--deep);color:var(--white)}.end .eye{color:var(--white)}.end :focus-visible{outline-color:var(--white)}
+.tel{display:block;font-size:clamp(2.3rem,8.6vw,8.5rem);margin:20px 0 44px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.end>.ex{margin:0 0 30px;white-space:normal}
+.where{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;border-top:1px solid color-mix(in srgb,var(--white) 26%,transparent);padding-top:32px}
+.where p{font-size:clamp(1.15rem,1.6vw,1.45rem);max-width:30em}.where .cta{margin:0}.where .pill{border-color:color-mix(in srgb,var(--white) 55%,transparent)}.where .pill:hover{background:var(--white);border-color:var(--white);color:var(--deep)}
+footer{padding-top:28px;padding-bottom:28px;font-size:.85rem}
+.bar{display:none}
+.js .rv{opacity:0;transform:translateY(28px);transition:opacity .8s,transform 1s cubic-bezier(.16,1,.3,1)}.js .rv.in{opacity:1;transform:none}
+@media(max-width:860px){
+ nav a.l,nav .pill{display:none}nav{padding-top:8px;padding-bottom:8px}nav .mark{font-size:1.02rem}
+ .hero{display:flex;flex-direction:column;justify-content:flex-end;align-items:stretch;gap:10px;padding-top:70px;padding-bottom:40px}
+ .hero h1{margin:12px 0 16px;font-size:clamp(2.25rem,10vw,3.5rem)}.hero .lede{font-size:1rem}.cta{margin-top:24px}
+ .split,.rows li{grid-template-columns:minmax(0,1fr)}.head{margin-bottom:34px}.cards li{min-height:0}
+ footer{padding-bottom:108px}
+ .bar{display:block;position:fixed;left:14px;right:14px;bottom:14px;z-index:30;transition:transform .35s,visibility .35s}.bar .pill{display:flex;min-height:56px}.bar.off{transform:translateY(150%);visibility:hidden}
+}
+.map{position:relative;--night:color-mix(in srgb,var(--p) 30%,#03070b);--h:calc(100svh - var(--top));background:var(--night)}
+.stage{position:sticky;top:var(--top);height:var(--h);overflow:hidden;background:radial-gradient(75% 60% at 68% 42%,color-mix(in srgb,var(--p) 75%,#06101a),var(--night) 100%)}
+.stage canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y;cursor:grab}
+.stage .spine{display:none}
+.story{position:relative;z-index:2;margin-top:calc(-1 * var(--h));pointer-events:none}
+.step{min-height:var(--h);display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:90px var(--pad) 40px}
+.step>*{pointer-events:auto}
+.zones{list-style:none;padding:0}
+.map .copy{color:var(--white);max-width:min(40%,560px)}
+.map h1{margin:8px 0 16px;font-size:clamp(2.6rem,4.8vw,4.8rem)}.map .lede{font-size:1.15rem}.map .cta{margin-top:24px}
+.map .kick{font-size:.95rem;opacity:.8}
+.map .hint{margin-top:22px;font-size:.93rem;opacity:.8}
+.map .copy .pill.full{background:var(--white);border-color:var(--white);color:var(--night)}
+.map :focus-visible{outline-color:var(--white)}
+.card{width:min(380px,100%);color:var(--white);background:color-mix(in srgb,var(--night) 94%,transparent);border:1px solid rgba(255,255,255,.16);border-left:4px solid #ff6e45;border-radius:14px;padding:22px 24px;backdrop-filter:blur(10px)}
+.card h3{font-size:2.3rem;font-weight:240}.card p{margin-top:4px;font-size:1.1rem}
+.spot{position:absolute;left:0;top:0;width:0;height:0;visibility:hidden;color:var(--white)}
+.live .spot{visibility:visible}.zoomed .spot:not(.on){visibility:hidden}
+.spot i{position:absolute;left:-7px;top:-7px;width:14px;height:14px;border-radius:50%;background:#ff6e45;box-shadow:0 0 0 6px rgba(255,110,69,.28);animation:beat 1.2s ease-out 4}
+@keyframes beat{0%{box-shadow:0 0 0 0 rgba(255,110,69,.85)}100%{box-shadow:0 0 0 20px rgba(255,110,69,0)}}
+.spot>span{position:absolute;top:-22px;left:54px;min-height:44px;display:flex;align-items:center;padding:0 14px;white-space:nowrap;font-size:.95rem;font-weight:500;border-radius:99px;background:rgba(3,10,16,.82);border:1px solid rgba(255,255,255,.28)}
+.spot::before{content:"";position:absolute;left:8px;top:0;width:46px;height:2px;background:#ff9a7d;transform-origin:right}
+.spot.lf::before{transform-origin:left}.live .spot::before{animation:draw .9s .8s ease-out backwards}.zoomed .spot.on::before{animation:draw2 .7s .2s ease-out backwards}
+@keyframes draw{from{transform:scaleX(0)}}@keyframes draw2{from{transform:scaleX(0)}}
+.spot.lf>span{left:auto;right:54px}.spot.lf::before{left:-54px;transform-origin:left}
+.spot i::after{content:"";position:absolute;inset:-14px}
+.chips{position:absolute;z-index:3;left:0;right:0;top:84px;display:flex;justify-content:center;gap:6px;padding:0 8px;visibility:hidden}
+.chips button{min-height:44px;padding:0 13px;border-radius:99px;color:var(--white);background:rgba(3,10,16,.6);border:1px solid rgba(255,255,255,.22);font-size:.9rem;white-space:nowrap}
+.chips button[aria-pressed=true]{background:var(--white);color:var(--night);border-color:var(--white)}
+.zoomed .chips{visibility:visible}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.samplenote{padding:18px var(--pad);border-bottom:1px solid var(--line)}.samplenote .demo,.samplenote .now{margin:0 0 6px}
+.bar.light .pill.full{background:#fff;border-color:#fff;color:#06131f}
+.map.nogl{background:var(--white)}.nogl .stage{background:var(--white)}.nogl .stage canvas,.nogl .spot{display:none}
+.nogl .stage .spine{display:block;position:absolute;right:4%;top:70px;bottom:20px;width:46%}
+.nogl .copy{color:var(--ink)}.nogl .copy .pill.full{background:var(--deep);color:var(--white)}
+.spine .v rect,.spine .v path,.spine .sac{fill:var(--white);stroke:var(--deep);stroke-width:1.8;stroke-linejoin:round}
+.spine .v>g{animation:seat .6s cubic-bezier(.16,1,.3,1) calc(var(--i) * 55ms) backwards}
+@keyframes seat{from{opacity:0;transform:translateX(-18px)}}
+.spine .v rect,.spine .v path,.spine .sac{transition:fill .5s}
+.spine[data-z="0"] .r0 :is(rect,path),.spine[data-z="1"] .r1 :is(rect,path),.spine[data-z="2"] .r2 :is(rect,path){fill:color-mix(in srgb,var(--p) 42%,var(--white))}
+.spine[data-z="3"] .g3 .n{stroke:var(--deep)}.spine[data-z="3"] .g3 .trunk{stroke-width:9}
+.spine[data-z="0"] .g0 .n{stroke:var(--deep)}
+.spine .z{cursor:pointer}.spine .hit{fill:transparent}
+.spine .pt{fill:var(--white);stroke:var(--deep);stroke-width:2.5;transition:fill .3s}
+.spine .con{fill:none;stroke:var(--deep);stroke-width:2;stroke-dasharray:1 1;stroke-dashoffset:1;opacity:0;transition:stroke-dashoffset .7s,opacity .2s}
+.spine .ring{fill:none;stroke:var(--deep);stroke-width:2;opacity:0;transform-box:fill-box;transform-origin:center}
+.spine[data-z="0"] .z0 .con,.spine[data-z="1"] .z1 .con,.spine[data-z="2"] .z2 .con,.spine[data-z="3"] .z3 .con{stroke-dashoffset:0;opacity:1}
+.spine[data-z="0"] .z0 .pt,.spine[data-z="1"] .z1 .pt,.spine[data-z="2"] .z2 .pt,.spine[data-z="3"] .z3 .pt{fill:var(--deep)}
+.spine[data-z="0"] .z0 .ring,.spine[data-z="1"] .z1 .ring,.spine[data-z="2"] .z2 .ring,.spine[data-z="3"] .z3 .ring{animation:ring 1.5s ease-out 3}
+@keyframes ring{0%{opacity:.9;transform:scale(1)}100%{opacity:0;transform:scale(3.2)}}
+.spine .pulse{animation:none}
+.spine[data-z="0"] .g0 .pulse,.spine[data-z="2"] .g3 .pulse,.spine[data-z="3"] .g3 .pulse{animation:pulse 1.8s linear calc(var(--i) * .15s) 2}
+.spine .dsc{fill:color-mix(in srgb,var(--p) 45%,var(--white))}
+.spine path.cord{fill:none;stroke:color-mix(in srgb,var(--p) 55%,var(--white));stroke-width:5;stroke-linecap:round;stroke-linejoin:round}.spine path.thin{stroke-width:1.6}
+.spine .n{fill:none;stroke:color-mix(in srgb,var(--p) 55%,var(--white));stroke-width:2.2;stroke-linecap:round}.spine .trunk{stroke-width:5}
+.pulse{fill:none;stroke:var(--deep);stroke-width:5;stroke-linecap:round;stroke-dasharray:7 200;stroke-dashoffset:7;opacity:0;animation:pulse 3s linear calc(1.6s + var(--i,0) * .42s) infinite}
+@keyframes pulse{0%{opacity:1;stroke-dashoffset:7}70%{opacity:1;stroke-dashoffset:-100}71%,100%{opacity:0;stroke-dashoffset:-100}}
+.spine text{font-size:23px;font-weight:400;fill:var(--ink)}.spine .nl text{font-size:21px;fill:var(--deep)}
+.spine .lab path{fill:none;stroke:color-mix(in srgb,var(--ink) 40%,transparent);stroke-width:1.5}
+main>section>.nline{height:60px;margin:calc(-1 * clamp(64px,8vw,120px) + 6px) calc(-1 * var(--pad)) 34px}
+.nline svg{display:block;width:100%;height:100%}.nline path{vector-effect:non-scaling-stroke}
+.nline .n{fill:none;stroke:color-mix(in srgb,var(--p) 50%,transparent);stroke-width:1.6}
+.nline .pulse{stroke-width:4;vector-effect:none;animation-duration:4.5s}
+main>section.end .nline path{stroke:color-mix(in srgb,var(--white) 70%,transparent)}
+#services .cards{grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr))}
+.steps{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:36px;counter-reset:s}
+.steps li{border-top:2px solid var(--deep);padding-top:20px;counter-increment:s}.steps li::before{content:counter(s);display:block;font-weight:200;font-size:3rem;line-height:1;margin-bottom:14px;color:var(--deep)}
+.steps h3{margin-bottom:8px}.fine{margin-top:28px;font-size:.8rem}.fine a{text-decoration:underline}
+@media(max-width:860px){
+.chips{top:64px}
+.step{justify-content:flex-end;align-items:stretch;padding:0 16px 92px}
+.story>div.step{padding-bottom:26px}
+.map .copy{max-width:none}.map h1{margin:4px 0 8px;font-size:clamp(2rem,9vw,3rem)}.map .lede{font-size:1rem}.map .cta{margin-top:14px}.map .cta .pill{flex:1}.map .hint{margin-top:10px;text-align:center}
+.card{width:100%;padding:14px 18px}.card h3{font-size:1.7rem}.card p{font-size:1rem}
+.nogl .stage .spine{left:0;right:0;width:100%;bottom:45%}
+#services .cards{grid-template-columns:minmax(0,1fr)}
+.spine text,.spine .nl text{font-size:29px}}
+
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div id="demo-banner" style="position:fixed;top:0;left:0;right:0;z-index:2147483647;background:#111;color:#fff;font:600 13px/1.4 system-ui,sans-serif;text-align:center;padding:6px 10px">Demo prepared by Alexandros Lemesios for Physiohouse - not the official website</div><div style="height:30px"></div>
+<nav>
+  <a class="mark" href="#top"><span data-l="el">Physiohouse</span><span data-l="en">Physiohouse</span></a>
+  <a class="l" href="#services"><span data-l="el">Υπηρεσίες</span><span data-l="en">Services</span></a>
+  
+  <button class="lang" type="button"><span data-l="el" lang="en">EN</span><span data-l="en" lang="el">ΕΛ</span></button>
+  <a class="pill" href="tel:+35799852442"><span data-l="el">Ραντεβού</span><span data-l="en">Call to book</span></a>
+</nav>
+<header class="map" id="top">
+  <div class="stage"><canvas aria-hidden="true"></canvas><div class="spine" data-z="0" aria-hidden="true"><svg viewBox="0 0 540 636">
+<path class="cord" d="M244.7 31.5L240.3 45L237.1 58.5L236 72L238.1 85.5L243.1 99L249.5 112.5L256 127.8L264.2 145.3L273.5 162.8L282.5 180.3L289.4 197.8L292.7 215.3L292 232.8L288.7 250.3L283.6 267.8L277.6 285.3L271.4 302.8L266 320.3L259.8 341.5L250 368.5"/><path class="cord thin" d="M250 368.5C244.3 395.5 246.8 412.5 247.8 430.5M250 368.5C247.3 395.5 260 439.5 261 457.5M250 368.5C251.3 395.5 264 439.5 265 457.5"/>
+<g class="g0"><path class="n " d="M202.4 85.5C180.4 91.5 190 117.8 178 141.8"/><path class="pulse" pathLength="100" style="--i:0" d="M202.4 85.5C180.4 91.5 190 117.8 178 141.8"/><path class="n " d="M206.8 99C184.8 105 190 117.8 178 141.8"/><path class="pulse" pathLength="100" style="--i:1" d="M206.8 99C184.8 105 190 117.8 178 141.8"/><path class="n " d="M212.5 112.5C190.5 118.5 190 117.8 178 141.8"/><path class="pulse" pathLength="100" style="--i:2" d="M212.5 112.5C190.5 118.5 190 117.8 178 141.8"/><path class="n " d="M219 127.8C197 133.8 190 117.8 178 141.8"/><path class="pulse" pathLength="100" style="--i:3" d="M219 127.8C197 133.8 190 117.8 178 141.8"/><path class="n trunk" d="M178 141.8C162 161.8 156 175.8 156 197.8"/><path class="pulse" pathLength="100" style="--i:3" d="M178 141.8C162 161.8 156 175.8 156 197.8"/></g><g class="g3"><path class="n " d="M247.8 433.5C273.8 439.5 316 489.5 350 509.5"/><path class="pulse" pathLength="100" style="--i:0" d="M247.8 433.5C273.8 439.5 316 489.5 350 509.5"/><path class="n " d="M258 460.5C284 466.5 316 489.5 350 509.5"/><path class="pulse" pathLength="100" style="--i:1" d="M258 460.5C284 466.5 316 489.5 350 509.5"/><path class="n " d="M265.5 479.5C291.5 485.5 316 489.5 350 509.5"/><path class="pulse" pathLength="100" style="--i:2" d="M265.5 479.5C291.5 485.5 316 489.5 350 509.5"/><path class="n " d="M274.8 497.5C300.8 503.5 316 489.5 350 509.5"/><path class="pulse" pathLength="100" style="--i:3" d="M274.8 497.5C300.8 503.5 316 489.5 350 509.5"/><path class="n trunk" d="M350 509.5C388 531.5 386 571.5 402 621.5"/><path class="pulse" pathLength="100" style="--i:3" d="M350 509.5C388 531.5 386 571.5 402 621.5"/></g>
+<ellipse class="dsc" cx="224.2" cy="38.3" rx="11.3" ry="1.6" transform="rotate(19.3 224.2 38.3)"/><ellipse class="dsc" cx="220" cy="51.8" rx="11.7" ry="1.6" transform="rotate(14.6 220 51.8)"/><ellipse class="dsc" cx="217.4" cy="65.3" rx="12" ry="1.6" transform="rotate(6.4 217.4 65.3)"/><ellipse class="dsc" cx="217.4" cy="78.8" rx="12.3" ry="1.6" transform="rotate(-7.7 217.4 78.8)"/><ellipse class="dsc" cx="220.8" cy="92.3" rx="12.7" ry="1.6" transform="rotate(-19.3 220.8 92.3)"/><ellipse class="dsc" cx="226.4" cy="105.8" rx="13" ry="1.6" transform="rotate(-24.3 226.4 105.8)"/><ellipse class="dsc" cx="232.4" cy="119" rx="13" ry="1.9" transform="rotate(-23.7 232.4 119)"/><ellipse class="dsc" cx="239.6" cy="136.5" rx="13.5" ry="1.9" transform="rotate(-23.7 239.6 136.5)"/><ellipse class="dsc" cx="248" cy="154" rx="14.1" ry="1.9" transform="rotate(-26.9 248 154)"/><ellipse class="dsc" cx="256.8" cy="171.5" rx="14.6" ry="1.9" transform="rotate(-25.9 256.8 171.5)"/><ellipse class="dsc" cx="264.4" cy="189" rx="15.2" ry="1.9" transform="rotate(-20.2 264.4 189)"/><ellipse class="dsc" cx="269.2" cy="206.5" rx="15.7" ry="1.9" transform="rotate(-9.1 269.2 206.5)"/><ellipse class="dsc" cx="269.8" cy="224" rx="16.3" ry="1.9" transform="rotate(4.1 269.8 224)"/><ellipse class="dsc" cx="267.1" cy="241.5" rx="16.8" ry="1.9" transform="rotate(12.5 267.1 241.5)"/><ellipse class="dsc" cx="262.3" cy="259" rx="17.4" ry="1.9" transform="rotate(18 262.3 259)"/><ellipse class="dsc" cx="256" cy="276.5" rx="17.9" ry="1.9" transform="rotate(20.7 256 276.5)"/><ellipse class="dsc" cx="249.3" cy="294" rx="18.5" ry="1.9" transform="rotate(21.1 249.3 294)"/><ellipse class="dsc" cx="242.8" cy="311.5" rx="19" ry="1.9" transform="rotate(19 242.8 311.5)"/><ellipse class="dsc" cx="237.4" cy="328" rx="20.5" ry="3.1" transform="rotate(19.5 237.4 328)"/><ellipse class="dsc" cx="226.8" cy="355" rx="21.4" ry="3.1" transform="rotate(21.9 226.8 355)"/><ellipse class="dsc" cx="217.5" cy="382" rx="22.3" ry="3.1" transform="rotate(14.3 217.5 382)"/><ellipse class="dsc" cx="214.8" cy="409" rx="23.1" ry="3.1" transform="rotate(-3.9 214.8 409)"/><ellipse class="dsc" cx="220.6" cy="436" rx="24" ry="3.1" transform="rotate(-19.2 220.6 436)"/><g class="v r0" style="--i:0" transform="translate(226.7 31.5) rotate(20.5)"><g><rect x="-13" y="-5.5" width="26" height="11" rx="4.5"/><path d="M23 -2.75L35 2.2L33 4.95L23 2.75Z"/></g></g><g class="v r0" style="--i:1" transform="translate(222 45) rotate(17.4)"><g><rect x="-13.3" y="-5.5" width="26.7" height="11" rx="4.5"/><path d="M23.333333333333336 -2.75L35.333333333333336 2.2L33.333333333333336 4.95L23.333333333333336 2.75Z"/></g></g><g class="v r0" style="--i:2" transform="translate(218.5 58.5) rotate(10.9)"><g><rect x="-13.7" y="-5.5" width="27.3" height="11" rx="4.5"/><path d="M23.666666666666664 -2.75L35.666666666666664 2.2L33.666666666666664 4.95L23.666666666666664 2.75Z"/></g></g><g class="v r0" style="--i:3" transform="translate(217 72) rotate(0.5)"><g><rect x="-14" y="-5.5" width="28" height="11" rx="4.5"/><path d="M24 -2.75L36 2.2L34 4.95L24 2.75Z"/></g></g><g class="v r0" style="--i:4" transform="translate(218.8 85.5) rotate(-14.4)"><g><rect x="-14.3" y="-5.5" width="28.7" height="11" rx="4.5"/><path d="M24.333333333333336 -2.75L36.333333333333336 2.2L34.333333333333336 4.95L24.333333333333336 2.75Z"/></g></g><g class="v r0" style="--i:5" transform="translate(223.4 99) rotate(-22.6)"><g><rect x="-14.7" y="-5.5" width="29.3" height="11" rx="4.5"/><path d="M24.666666666666664 -2.75L36.666666666666664 2.2L34.666666666666664 4.95L24.666666666666664 2.75Z"/></g></g><g class="v r0" style="--i:6" transform="translate(229.5 112.5) rotate(-24.6)"><g><rect x="-15" y="-5.5" width="30" height="11" rx="4.5"/><path d="M25 -2.75L37 2.2L35 4.95L25 2.75Z"/></g></g><g class="v r1" style="--i:7" transform="translate(236 127.8) rotate(-21)"><g><rect x="-15" y="-7.3" width="30" height="14.5" rx="4.5"/><path d="M25 -4.35C37 -1.4500000000000002 45 5.800000000000001 49 10.875L43 11.600000000000001C37 7.25 31 4.35 25 2.9000000000000004Z"/></g></g><g class="v r1" style="--i:8" transform="translate(243.6 145.3) rotate(-25.9)"><g><rect x="-15.5" y="-7.3" width="31.1" height="14.5" rx="4.5"/><path d="M25.545454545454547 -4.35C37.54545454545455 -1.4500000000000002 45.54545454545455 5.800000000000001 49.54545454545455 10.875L43.54545454545455 11.600000000000001C37.54545454545455 7.25 31.545454545454547 4.35 25.545454545454547 2.9000000000000004Z"/></g></g><g class="v r1" style="--i:9" transform="translate(252.5 162.8) rotate(-26.9)"><g><rect x="-16.1" y="-7.3" width="32.2" height="14.5" rx="4.5"/><path d="M26.09090909090909 -4.35C38.09090909090909 -1.4500000000000002 46.09090909090909 5.800000000000001 50.09090909090909 10.875L44.09090909090909 11.600000000000001C38.09090909090909 7.25 32.09090909090909 4.35 26.09090909090909 2.9000000000000004Z"/></g></g><g class="v r1" style="--i:10" transform="translate(260.9 180.3) rotate(-23.7)"><g><rect x="-16.6" y="-7.3" width="33.3" height="14.5" rx="4.5"/><path d="M26.636363636363637 -4.35C38.63636363636364 -1.4500000000000002 46.63636363636364 5.800000000000001 50.63636363636364 10.875L44.63636363636364 11.600000000000001C38.63636363636364 7.25 32.63636363636364 4.35 26.636363636363637 2.9000000000000004Z"/></g></g><g class="v r1" style="--i:11" transform="translate(267.3 197.8) rotate(-15.4)"><g><rect x="-17.2" y="-7.3" width="34.4" height="14.5" rx="4.5"/><path d="M27.18181818181818 -4.35C39.18181818181818 -1.4500000000000002 47.18181818181818 5.800000000000001 51.18181818181818 10.875L45.18181818181818 11.600000000000001C39.18181818181818 7.25 33.18181818181818 4.35 27.18181818181818 2.9000000000000004Z"/></g></g><g class="v r1" style="--i:12" transform="translate(270 215.3) rotate(-1.4)"><g><rect x="-17.7" y="-7.3" width="35.5" height="14.5" rx="4.5"/><path d="M27.727272727272727 -4.35C39.72727272727273 -1.4500000000000002 47.72727272727273 5.800000000000001 51.72727272727273 10.875L45.72727272727273 11.600000000000001C39.72727272727273 7.25 33.72727272727273 4.35 27.727272727272727 2.9000000000000004Z"/></g></g><g class="v r1" style="--i:13" transform="translate(268.8 232.8) rotate(8.7)"><g><rect x="-18.3" y="-7.3" width="36.5" height="14.5" rx="4.5"/><path d="M28.272727272727273 -4.35C40.27272727272727 -1.4500000000000002 48.27272727272727 5.800000000000001 52.27272727272727 10.875L46.27272727272727 11.600000000000001C40.27272727272727 7.25 34.27272727272727 4.35 28.272727272727273 2.9000000000000004Z"/></g></g><g class="v r1" style="--i:14" transform="translate(264.9 250.3) rotate(15.6)"><g><rect x="-18.8" y="-7.3" width="37.6" height="14.5" rx="4.5"/><path d="M28.81818181818182 -4.35C40.81818181818182 -1.4500000000000002 48.81818181818182 5.800000000000001 52.81818181818182 10.875L46.81818181818182 11.600000000000001C40.81818181818182 7.25 34.81818181818182 4.35 28.81818181818182 2.9000000000000004Z"/></g></g><g class="v r1" style="--i:15" transform="translate(259.3 267.8) rotate(19.7)"><g><rect x="-19.4" y="-7.3" width="38.7" height="14.5" rx="4.5"/><path d="M29.363636363636363 -4.35C41.36363636363636 -1.4500000000000002 49.36363636363636 5.800000000000001 53.36363636363636 10.875L47.36363636363636 11.600000000000001C41.36363636363636 7.25 35.36363636363636 4.35 29.363636363636363 2.9000000000000004Z"/></g></g><g class="v r1" style="--i:16" transform="translate(252.7 285.3) rotate(21.2)"><g><rect x="-19.9" y="-7.3" width="39.8" height="14.5" rx="4.5"/><path d="M29.90909090909091 -4.35C41.90909090909091 -1.4500000000000002 49.90909090909091 5.800000000000001 53.90909090909091 10.875L47.90909090909091 11.600000000000001C41.90909090909091 7.25 35.90909090909091 4.35 29.90909090909091 2.9000000000000004Z"/></g></g><g class="v r1" style="--i:17" transform="translate(246 302.8) rotate(20.3)"><g><rect x="-20.5" y="-7.3" width="40.9" height="14.5" rx="4.5"/><path d="M30.454545454545453 -4.35C42.45454545454545 -1.4500000000000002 50.45454545454545 5.800000000000001 54.45454545454545 10.875L48.45454545454545 11.600000000000001C42.45454545454545 7.25 36.45454545454545 4.35 30.454545454545453 2.9000000000000004Z"/></g></g><g class="v r1" style="--i:18" transform="translate(240 320.3) rotate(17.4)"><g><rect x="-21" y="-7.3" width="42" height="14.5" rx="4.5"/><path d="M31 -4.35C43 -1.4500000000000002 51 5.800000000000001 55 10.875L49 11.600000000000001C43 7.25 37 4.35 31 2.9000000000000004Z"/></g></g><g class="v r2" style="--i:19" transform="translate(232.3 341.5) rotate(21.9)"><g><rect x="-22.5" y="-11" width="45" height="22" rx="7"/><path d="M32.5 -6.050000000000001L54.5 -3.3Q58.5 2.2 53.5 5.5L32.5 6.050000000000001Z"/></g></g><g class="v r2" style="--i:20" transform="translate(221.7 368.5) rotate(19.4)"><g><rect x="-23.4" y="-11" width="46.8" height="22" rx="7"/><path d="M33.375 -6.050000000000001L55.375 -3.3Q59.375 2.2 54.375 5.5L33.375 6.050000000000001Z"/></g></g><g class="v r2" style="--i:21" transform="translate(215 395.5) rotate(6.1)"><g><rect x="-24.3" y="-11" width="48.5" height="22" rx="7"/><path d="M34.25 -6.050000000000001L56.25 -3.3Q60.25 2.2 55.25 5.5L34.25 6.050000000000001Z"/></g></g><g class="v r2" style="--i:22" transform="translate(216.7 422.5) rotate(-12.4)"><g><rect x="-25.1" y="-11" width="50.3" height="22" rx="7"/><path d="M35.125 -6.050000000000001L57.125 -3.3Q61.125 2.2 56.125 5.5L35.125 6.050000000000001Z"/></g></g><g class="v r2" style="--i:23" transform="translate(226 449.5) rotate(-25)"><g><rect x="-26" y="-11" width="52" height="22" rx="7"/><path d="M36 -6.050000000000001L58 -3.3Q62 2.2 57 5.5L36 6.050000000000001Z"/></g></g>
+<path class="sac" d="M212.1 465.5L262.1 463.5C285.6 491.5 285.2 511.5 280 531.5L265 530.5C249.1 505.5 215.8 487.5 212.1 465.5Z"/>
+<path class="sac" d="M266 534.5h13q0 13-9 22q-7 2-9-4q6-7 5-18Z"/>
+<g class="lab l0"><path d="M136 26.5h-10V118.5h10"/><text x="112" y="80.5" text-anchor="end"><tspan data-l="el">Αυχένας</tspan><tspan data-l="en">Neck</tspan></text></g><g class="lab l1"><path d="M136 120.8h-10V327.3h10"/><text x="112" y="232" text-anchor="end"><tspan data-l="el">Πλάτη</tspan><tspan data-l="en">Mid back</tspan></text></g><g class="lab l2"><path d="M136 330.5h-10V460.5h10"/><text x="112" y="403.5" text-anchor="end"><tspan data-l="el">Μέση</tspan><tspan data-l="en">Lower back</tspan></text></g>
+<g class="nl"><text x="422" y="613.5" text-anchor="start"><tspan data-l="el">ισχιακό</tspan><tspan data-l="en">sciatic</tspan></text><text x="422" y="639.5" text-anchor="start"><tspan data-l="el">νεύρο</tspan><tspan data-l="en">nerve</tspan></text></g><g class="z z0" data-z="0"><path class="con" pathLength="1" d="M136 72.5C157 72.5 157 72 188 72"/><circle class="ring" cx="197" cy="72" r="9"/><circle class="pt" cx="197" cy="72" r="7"/><circle class="hit" cx="197" cy="72" r="48"/></g><g class="z z1" data-z="1"><path class="con" pathLength="1" d="M136 224C206.3 224 206.3 215.3 237.3 215.3"/><circle class="ring" cx="246.3" cy="215.3" r="9"/><circle class="pt" cx="246.3" cy="215.3" r="7"/><circle class="hit" cx="246.3" cy="215.3" r="48"/></g><g class="z z2" data-z="2"><path class="con" pathLength="1" d="M136 395.5C144.8 395.5 144.8 395.5 175.8 395.5"/><circle class="ring" cx="184.8" cy="395.5" r="9"/><circle class="pt" cx="184.8" cy="395.5" r="7"/><circle class="hit" cx="184.8" cy="395.5" r="48"/></g><g class="z z3" data-z="3"><path class="con" pathLength="1" d="M438 589.5C432 569.5 420 559.5 399 559.5"/><circle class="ring" cx="390" cy="559.5" r="9"/><circle class="pt" cx="390" cy="559.5" r="7"/><circle class="hit" cx="390" cy="559.5" r="48"/></g>
+</svg></div><div class="chips" role="group" aria-label="Σημείο πόνου / Pain area"><button type="button" data-z="0" aria-pressed="false"><span data-l="el">Αυχένας</span><span data-l="en">Neck</span></button><button type="button" data-z="1" aria-pressed="false"><span data-l="el">Πλάτη</span><span data-l="en">Mid back</span></button><button type="button" data-z="2" aria-pressed="false"><span data-l="el">Μέση</span><span data-l="en">Lower back</span></button><button type="button" data-z="3" aria-pressed="false"><span data-l="el">Ισχιακό</span><span data-l="en">Sciatic</span></button></div><button type="button" class="spot" data-z="0" tabindex="-1" aria-hidden="true"><i></i><span><span data-l="el">Αυχένας</span><span data-l="en">Neck</span></span></button><button type="button" class="spot lf" data-z="1" tabindex="-1" aria-hidden="true"><i></i><span><span data-l="el">Πλάτη</span><span data-l="en">Mid back</span></span></button><button type="button" class="spot" data-z="2" tabindex="-1" aria-hidden="true"><i></i><span><span data-l="el">Μέση</span><span data-l="en">Lower back</span></span></button><button type="button" class="spot lf" data-z="3" tabindex="-1" aria-hidden="true"><i></i><span><span data-l="el">Ισχιακό</span><span data-l="en">Sciatic</span></span></button></div><div class="story"><div class="step">
+  <div class="copy">
+    <p class="kick"><span data-l="el">Φυσιοθεραπεία στο ΓεΣΥ</span><span data-l="en">GESY physiotherapy</span></p>
+    <h1><span data-l="el">Φυσιοθεραπεία στη Λεμεσό</span><span data-l="en">Physiotherapy in Limassol</span></h1>
+    
+    <div class="cta"><a class="pill full" href="tel:+35799852442"><span data-l="el">Κλείστε ραντεβού</span><span data-l="en">Call for an appointment</span></a></div>
+    <p class="hint"><span data-l="el">Πατήστε ή σύρετε το σώμα.</span><span data-l="en">Tap or drag the body.</span></p>
+  </div>
+  </div><h2 class="sr"><span data-l="el">Πού πονάτε;</span><span data-l="en">Where does it hurt?</span></h2><ol class="zones"><li class="step"><div class="card"><h3><span data-l="el">Αυχένας</span><span data-l="en">Neck</span></h3><p><span data-l="el">Πιάσιμο, πόνος στο χέρι</span><span data-l="en">Stiffness, arm pain</span></p></div></li><li class="step"><div class="card"><h3><span data-l="el">Πλάτη</span><span data-l="en">Mid back</span></h3><p><span data-l="el">Δυσκαμψία από το γραφείο</span><span data-l="en">Stiff from desk work</span></p></div></li><li class="step"><div class="card"><h3><span data-l="el">Μέση</span><span data-l="en">Lower back</span></h3><p><span data-l="el">Πονάει στο σήκωμα</span><span data-l="en">Pain when lifting</span></p></div></li><li class="step"><div class="card"><h3><span data-l="el">Ισχιακό νεύρο</span><span data-l="en">Sciatic nerve</span></h3><p><span data-l="el">Πόνος που κατεβαίνει στο πόδι</span><span data-l="en">Pain down the leg</span></p></div></li></ol></div>
+</header>
+<main>
+<div class="samplenote"><p class="now" hidden></p>
+    </div>
+<section id="services" class="tint"><div class="nline" aria-hidden="true"><svg viewBox="0 0 1200 60" preserveAspectRatio="none"><path class="n" d="M0 30C100 30 140 12 240 18S420 46 540 34S760 10 880 24S1100 34 1200 30M240 18q40-4 62-16M540 34q36 6 58 22M880 24q34-8 54-22"/><path class="pulse" pathLength="100" d="M0 30C100 30 140 12 240 18S420 46 540 34S760 10 880 24S1100 34 1200 30"/></svg></div><div class="head rv"><h2><span data-l="el">Άλλες θεραπείες</span><span data-l="en">Other treatments</span></h2></div><ul class="cards">
+<li class="rv"><h3><span data-l="el">Κρουστικοί υπέρηχοι (shockwave)</span><span data-l="en">Shockwave therapy</span></h3></li><li class="rv"><h3><span data-l="el">Υπερβαρική οξυγονοθεραπεία</span><span data-l="en">Hyperbaric oxygen therapy</span></h3></li><li class="rv"><h3><span data-l="el">Βελονισμός</span><span data-l="en">Acupuncture</span></h3></li><li class="rv"><h3><span data-l="el">Βεντούζες</span><span data-l="en">Cupping</span></h3></li><li class="rv"><h3><span data-l="el">Μασάζ</span><span data-l="en">Massage</span></h3></li>
+</ul></section>
+<section id="team"><div class="nline" aria-hidden="true"><svg viewBox="0 0 1200 60" preserveAspectRatio="none"><path class="n" d="M0 30C100 30 140 12 240 18S420 46 540 34S760 10 880 24S1100 34 1200 30M240 18q40-4 62-16M540 34q36 6 58 22M880 24q34-8 54-22"/><path class="pulse" pathLength="100" d="M0 30C100 30 140 12 240 18S420 46 540 34S760 10 880 24S1100 34 1200 30"/></svg></div><div class="head rv"><h2><span data-l="el">Η ομάδα</span><span data-l="en">The team</span></h2></div><div class="ph teamimg rv"><svg viewBox="0 0 240 100" preserveAspectRatio="xMidYMax meet" aria-hidden="true"><g transform="translate(0 12) scale(.88)"><circle cx="50" cy="42" r="17"/><path d="M17 100c2-24 15-35 33-35s31 11 33 35z"/></g><g transform="translate(152 12) scale(.88)"><circle cx="50" cy="42" r="17"/><path d="M17 100c2-24 15-35 33-35s31 11 33 35z"/></g><g transform="translate(70 0)"><circle cx="50" cy="42" r="17"/><path d="M17 100c2-24 15-35 33-35s31 11 33 35z"/></g></svg><span><span data-l="el">Φωτογραφία ομάδας</span><span data-l="en">Team photo</span></span></div><ul class="people blank">
+
+<li class="rv"><div class="ph face"><svg viewBox="0 0 100 100" preserveAspectRatio="xMidYMax meet" aria-hidden="true"><circle cx="50" cy="42" r="17"/><path d="M17 100c2-24 15-35 33-35s31 11 33 35z"/></svg><span><span data-l="el">Φωτογραφία</span><span data-l="en">Photo</span></span></div></li><li class="rv"><div class="ph face"><svg viewBox="0 0 100 100" preserveAspectRatio="xMidYMax meet" aria-hidden="true"><circle cx="50" cy="42" r="17"/><path d="M17 100c2-24 15-35 33-35s31 11 33 35z"/></svg><span><span data-l="el">Φωτογραφία</span><span data-l="en">Photo</span></span></div></li><li class="rv"><div class="ph face"><svg viewBox="0 0 100 100" preserveAspectRatio="xMidYMax meet" aria-hidden="true"><circle cx="50" cy="42" r="17"/><path d="M17 100c2-24 15-35 33-35s31 11 33 35z"/></svg><span><span data-l="el">Φωτογραφία</span><span data-l="en">Photo</span></span></div></li></ul></section>
+
+
+
+<section id="contact" class="end"><div class="nline" aria-hidden="true"><svg viewBox="0 0 1200 60" preserveAspectRatio="none"><path class="n" d="M0 30C100 30 140 12 240 18S420 46 540 34S760 10 880 24S1100 34 1200 30M240 18q40-4 62-16M540 34q36 6 58 22M880 24q34-8 54-22"/><path class="pulse" pathLength="100" d="M0 30C100 30 140 12 240 18S420 46 540 34S760 10 880 24S1100 34 1200 30"/></svg></div><p class="eye"><span data-l="el">Για ραντεβού</span><span data-l="en">For appointments</span></p>
+<a class="tel thin" href="tel:+35799852442">+357 99 852442</a>
+<div class="where"><p><span data-l="el">Αλκυόνης 16, 3087 Λεμεσός</span><span data-l="en">Alkionis 16, 3087 Limassol</span></p>
+<div class="cta"><a class="pill" href="https://www.google.com/maps/search/?api=1&amp;query=Physiohouse%20%CE%91%CE%BB%CE%BA%CF%85%CF%8C%CE%BD%CE%B7%CF%82%2016%2C%203087%20%CE%9B%CE%B5%CE%BC%CE%B5%CF%83%CF%8C%CF%82" target="_blank" rel="noopener"><span data-l="el">Οδηγίες στον χάρτη</span><span data-l="en">Get directions</span></a></div></div></section>
+</main>
+<footer><span data-l="el">Physiohouse</span><span data-l="en">Physiohouse</span>, 2026</footer>
+<div class="bar"><a class="pill full" href="tel:+35799852442"><span data-l="el">Κλείστε ραντεβού</span><span data-l="en">Call for an appointment</span></a></div>
+<script>
+(function(){
+var R=document.documentElement,$=function(s){return document.querySelector(s)},$$=function(s){return [].slice.call(document.querySelectorAll(s))},en=function(){return R.lang==='en'};
+var calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function top(){var b=$('#demo-banner');R.style.setProperty('--top',(b?b.offsetHeight:0)+'px');if(b&&b.nextElementSibling)b.nextElementSibling.style.height=b.offsetHeight+'px'}
+top();addEventListener('resize',top);
+var bar=$('.bar');function cta(){var c=$('.copy .cta').getBoundingClientRect(),end=$('#contact');bar.classList.toggle('off',c.bottom>0||end.getBoundingClientRect().top<innerHeight)}
+addEventListener('scroll',cta,{passive:true});cta();
+if('IntersectionObserver'in window&&!calm){R.classList.add('js');var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -6% 0px'});$$('.rv').forEach(function(e){io.observe(e)})}
+/* no open/closed claim on Cyprus public holidays */
+function holiday(y,m,d){
+ if(['1-1','1-6','3-25','4-1','5-1','8-15','10-1','10-28','12-24','12-25','12-26','12-31'].indexOf(m+'-'+d)>-1)return true;
+ var e=(19*(y%19)+15)%30,g=(2*(y%4)+4*(y%7)-e+34)%7,q=e+g+114,E=Date.UTC(y,Math.floor(q/31)-1,q%31+1+13);
+ return [-48,-2,-1,0,1,2,50].indexOf(Math.round((Date.UTC(y,m-1,d)-E)/864e5))>-1;
+}
+var rows=$$('.hrs li'),days={};
+var M=function(s){var a=s.split(':');return a[0]*60+ +a[1]},H=function(m){return String(m/60|0).padStart(2,'0')+':'+String(m%60).padStart(2,'0')};
+rows.forEach(function(li){var o=li.dataset.open.replace(/[\u2012-\u2015]/g,'-').trim(),ok=!o||/^\d{1,2}:\d\d\s*-\s*\d{1,2}:\d\d(\s*,\s*\d{1,2}:\d\d\s*-\s*\d{1,2}:\d\d)*$/.test(o);days[li.dataset.d]={li:li,r:ok?(o?o.split(',').map(function(x){return x.split('-').map(function(y){return M(y.trim())})}):[]):null}});
+function status(){
+ var z={};new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Nicosia',year:'numeric',month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date()).forEach(function(p){z[p.type]=+p.value});
+ var base=Date.UTC(z.year,z.month-1,z.day),min=z.hour*60+z.minute,at=function(k){var c=new Date(base+k*864e5);return{d:c.getUTCDay()||7,h:holiday(c.getUTCFullYear(),c.getUTCMonth()+1,c.getUTCDate())}};
+ rows.forEach(function(li){var x=days[li.dataset.d];li.classList.toggle('today',+li.dataset.d===at(0).d);li.lastElementChild.textContent=x.r&&!x.r.length?(en()?'Closed':'Κλειστά'):(en()&&li.dataset.openen?li.dataset.openen:li.dataset.open).replace(/,\s*/g,'\n')});
+ var text='',shut=false,t=at(0),x=days[t.d];
+ if(x&&x.r&&!t.h){var o=x.r.filter(function(a){return min>=a[0]&&min<a[1]})[0];
+  if(o)text=(en()?'Open now, until ':'Ανοιχτά τώρα, μέχρι ')+H(o[1]);
+  else for(var k=0;k<9&&!text;k++){var a=at(k),y=days[a.d];if(!y||!y.r||(a.h&&y.r.length))break;var n=y.r.filter(function(v){return k||v[0]>min})[0];
+   if(n){shut=true;var w=k===0?(en()?'today':'σήμερα'):k===1?(en()?'tomorrow':'αύριο'):(en()?'':a.d===6?'το ':a.d===7?'την ':'τη ')+y.li.querySelector('[data-l='+(en()?'en':'el')+']').textContent;text=(en()?'Closed now. Opens ':'Κλειστά τώρα. Ανοίγουμε ')+w+(en()?' at ':' στις ')+H(n[0])}}}
+ $$('.now').forEach(function(p){p.hidden=!text;p.textContent=text;p.classList.toggle('shut',shut)});
+}
+if(rows.length){status();setInterval(status,6e4)}
+var T={el:document.title,en:$('.mark [data-l=en]').textContent+', '+$('h1 [data-l=en]').textContent};
+$('.lang').addEventListener('click',function(){R.lang=en()?'el':'en';document.title=T[R.lang];if(rows.length)status();top()});
+/* 3D body map. No libraries. Uses $, $$, calm from the page script. */
+;(function(){
+var hd=$('.map'),stage=$('.stage'),cv=$('.stage canvas'),steps=$$('.step'),spots=$$('.spot'),chips=$$('.chips button'),art=$('.stage .spine');
+var lost=false,skinMesh=null,last=0,gl=null;try{gl=cv.getContext('webgl',{antialias:true,premultipliedAlpha:true})}catch(e){}
+var cur=null,goal={},zone=-1,raf=0,pulseAt=-1e9,userYaw=0,born=0,W=1,H=1,opaque=[],skin=null;
+var ANCH=[[0,1.515,-.05],[0,1.29,-.09],[0,1.08,-.07],[-.092,.70,-.06]];
+var VIEW=[{t:[0,.9,0],h:1.8,y:.5},{t:[0,1.47,0],h:.52,y:.75},{t:[0,1.27,0],h:.62,y:-.5},{t:[0,1.08,0],h:.56,y:1.05},{t:[-.05,.73,0],h:1.04,y:-.62}];
+function cl(v){return v<0?0:v>1?1:v}
+function stepTop(){return parseFloat(getComputedStyle(stage).top)||0}
+function progress(){var s=steps[0].getBoundingClientRect(),r=(stepTop()-s.top)/steps[1].offsetHeight;if(r<0)r=0;
+ var i=0,y=stepTop();steps.forEach(function(e,n){if(e.getBoundingClientRect().top<=y+2)i=n});
+ if(i>=steps.length-1)return steps.length-1;
+ var a=steps[i].getBoundingClientRect(),f=cl((y-a.top)/a.height),g=cl((f-.12)/.7);return i+(calm?Math.round(f):g*g*(3-2*g))}
+/* free area of the stage for the figure, so text never covers it */
+function area(i){var s=stage.getBoundingClientRect(),w=s.width,h=s.height;
+ if(innerWidth>860)return [w*.44,70,w-20,h-20];
+ var card=steps[i].firstElementChild,pad=parseFloat(getComputedStyle(steps[i]).paddingBottom)||0,top=i?104:62;
+ return [8,top,w-8,Math.max(top+180,h-pad-card.offsetHeight-8)]}
+function aim(){var hb=hd.getBoundingClientRect().bottom;bar.classList.toggle('light',!hd.classList.contains('nogl')&&hb>innerHeight-30);if(hb<0&&cur)return;var p=progress(),i=Math.min(Math.floor(p),VIEW.length-2),f=p-i,a=VIEW[i],b=VIEW[i+1],A=area(i),B=area(i+1);
+ function m(x,y){return x+(y-x)*f}
+ goal={t:[m(a.t[0],b.t[0]),m(a.t[1],b.t[1]),0],h:m(a.h,b.h),y:m(a.y,b.y),r:[m(A[0],B[0]),m(A[1],B[1]),m(A[2],B[2]),m(A[3],B[3])],
+  w:[1,2,3,4].map(function(n){return cl(1-Math.abs(p-n)*1.4)})};
+ steps.forEach(function(e,n){if(n)e.firstElementChild.style.opacity=cl(1.7-Math.abs(p-n)*2.4)});
+ var z=Math.round(p)-1;
+ if(z!==zone){zone=z;pulseAt=performance.now();userYaw=0;art.dataset.z=Math.max(0,z);
+  spots.forEach(function(c,n){c.classList.toggle('on',n===z)});chips.forEach(function(c,n){c.setAttribute('aria-pressed',n===z?'true':'false')});hd.classList.toggle('zoomed',z>=0)}
+ ask()}
+function go(z){var s=steps[z+1];scrollTo({top:scrollY+s.getBoundingClientRect().top-stepTop()+1,behavior:calm?'auto':'smooth'})}
+spots.concat(chips).forEach(function(b){b.addEventListener('click',function(){go(+b.dataset.z)})});
+
+/* geometry */
+function add(a,b){return[a[0]+b[0],a[1]+b[1],a[2]+b[2]]}function sub(a,b){return[a[0]-b[0],a[1]-b[1],a[2]-b[2]]}
+function mul(a,s){return[a[0]*s,a[1]*s,a[2]*s]}function cross(a,b){return[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]]}
+function norm(a){var l=Math.hypot(a[0],a[1],a[2])||1;return[a[0]/l,a[1]/l,a[2]/l]}
+var bones={v:[],i:[]},nerves={v:[],i:[]};
+function vert(m,p,n,s){m.v.push(p[0],p[1],p[2],n[0],n[1],n[2],s||0);return m.v.length/7-1}
+function ball(m,c,r){var R=9,S=12,base=m.v.length/7,a,b;
+ for(a=0;a<=R;a++)for(b=0;b<=S;b++){var t=a/R*Math.PI,q=b/S*2*Math.PI,d=[Math.sin(t)*Math.cos(q),Math.cos(t),Math.sin(t)*Math.sin(q)];
+  vert(m,[c[0]+d[0]*r[0],c[1]+d[1]*r[1],c[2]+d[2]*r[2]],norm([d[0]/r[0],d[1]/r[1],d[2]/r[2]]))}
+ for(a=0;a<R;a++)for(b=0;b<S;b++){var k=base+a*(S+1)+b;m.i.push(k,k+S+1,k+1,k+1,k+S+1,k+S+2)}}
+function tube(m,pts,r0,r1){var P=[],i,j,n=pts.length;
+ for(i=0;i<n-1;i++){var a=pts[Math.max(0,i-1)],b=pts[i],c=pts[i+1],d=pts[Math.min(n-1,i+2)];
+  for(j=0;j<10;j++){var t=j/10,t2=t*t,t3=t2*t;P.push([0,1,2].map(function(k){return .5*(2*b[k]+(c[k]-a[k])*t+(2*a[k]-5*b[k]+4*c[k]-d[k])*t2+(3*b[k]-a[k]-3*c[k]+d[k])*t3)}))}}
+ P.push(pts[n-1]);var S=7,base=m.v.length/7,len=0;
+ P.forEach(function(p,q){var T=norm(sub(P[Math.min(P.length-1,q+1)],P[Math.max(0,q-1)])),U=norm(cross(T,Math.abs(T[1])<.9?[0,1,0]:[1,0,0])),V=cross(T,U),r=r0+((r1===undefined?r0:r1)-r0)*q/(P.length-1);
+  if(q)len+=Math.hypot.apply(Math,sub(p,P[q-1]));
+  for(var s=0;s<=S;s++){var g=s/S*2*Math.PI,N=add(mul(U,Math.cos(g)),mul(V,Math.sin(g)));vert(m,add(p,mul(N,r)),N,len)}});
+ for(i=0;i<P.length-1;i++)for(j=0;j<S;j++){var k=base+i*(S+1)+j;m.i.push(k,k+S+1,k+1,k+1,k+S+1,k+S+2)}}
+var SP=[[1.555,-.012],[1.49,-.014],[1.43,-.043],[1.34,-.068],[1.24,-.066],[1.15,-.038],[1.08,-.022],[1.02,-.038]];
+function zAt(y){for(var i=0;i<SP.length-1;i++)if(y>=SP[i+1][0]){var a=SP[i],b=SP[i+1];return a[1]+(b[1]-a[1])*(a[0]-y)/(a[0]-b[0])}return SP[SP.length-1][1]}
+var VY=[],y=1.555,i;
+for(i=0;i<24;i++){var half=i<7?.0062:i<19?.0095:.0135,w=i<7?.017:i<19?.019+(i-7)*.0007:.03;y-=half;var z=zAt(y);VY.push(y);
+ ball(bones,[0,y,z],[w,half*.82,w*.85]);
+ tube(bones,[[0,y,z-w*.6],[0,y-half*(i>6&&i<19?1.6:.3),z-w-.022]],.0055,.0035);
+ tube(bones,[[-w-.012,y,z-.008],[0,y,z-.006],[w+.012,y,z-.008]],.0042);
+ y-=half+.0028;if(i>0&&i<23)ball(bones,[0,y+.0014,zAt(y)],[w*.82,.0022,w*.7])}
+function sheet(m,p){var c=[0,0,0];p.forEach(function(q){c=add(c,mul(q,1/p.length))});var A=[0,0,0];p.forEach(function(q,n){A=add(A,cross(sub(q,c),sub(p[(n+1)%p.length],c)))});A=norm(A);p.forEach(function(q,n){var r=p[(n+1)%p.length],N=A,a=vert(m,c,N);vert(m,q,N);vert(m,r,N);m.i.push(a,a+1,a+2)})}
+tube(bones,[[0,1.43,.062],[0,1.34,.078],[0,1.25,.07]],.011,.007);
+ball(bones,[0,.975,-.048],[.036,.042,.018]);tube(bones,[[0,.945,-.056],[0,.922,-.054],[0,.905,-.046]],.008,.002);
+[-1,1].forEach(function(s){
+ var A=[.068,.092,.108,.118,.126,.131,.134,.133,.127,.115,.1,.085];
+ A.forEach(function(a,n){var v=VY[7+n],z=zAt(v),p=[[s*.02,v,z-.008],[s*a*.66,v-.006,-.086],[s*a,v-.035,-.028]];if(n<10)p.push([s*a*.8,v-.066,.045]);tube(bones,p,.0046,.0016)});
+ sheet(bones,[[s*.03,.99,-.062],[s*.075,1.035,-.055],[s*.125,1.02,-.012],[s*.112,.96,.022],[s*.055,.915,.028],[s*.032,.93,-.02],[s*.03,.985,-.06]]);
+ sheet(bones,[[s*.048,1.425,-.092],[s*.148,1.405,-.072],[s*.105,1.34,-.096],[s*.066,1.285,-.096],[s*.052,1.35,-.096]]);
+ [[[.19,1.39,-.006],[.238,1.14,-.008],.012],[[.238,1.135,-.002],[.298,.885,.02],.0075],[[.085,.925,.002],[.095,.54,.004],.016],[[.096,.51,.004],[.101,.11,-.006],.012]].forEach(function(b){var a=[s*b[0][0],b[0][1],b[0][2]],c=[s*b[1][0],b[1][1],b[1][2]];tube(bones,[a,mul(add(a,c),.5),c],b[2]*.8);ball(bones,a,[b[2]*1.4,b[2]*1.3,b[2]*1.4]);ball(bones,c,[b[2]*1.4,b[2]*1.2,b[2]*1.4])});
+ tube(bones,[[s*.03,.99,-.062],[s*.075,1.035,-.055],[s*.125,1.02,-.012],[s*.112,.96,.022],[s*.055,.915,.028],[s*.032,.93,-.02],[s*.03,.985,-.06]],.0085);
+ tube(bones,[[s*.048,1.425,-.092],[s*.148,1.405,-.072],[s*.105,1.34,-.096],[s*.066,1.285,-.096],[s*.052,1.35,-.096],[s*.048,1.425,-.092]],.0055);
+ tube(bones,[[s*.02,1.455,.02],[s*.09,1.45,.035],[s*.185,1.425,-.02]],.0065);
+ [3,4,5,6,7].forEach(function(n){tube(nerves,[[s*.014,VY[n],zAt(VY[n])],[s*.05,VY[n]-.022,-.028],[s*.11,1.425,-.018]],.0026)});
+ tube(nerves,[[s*.11,1.425,-.018],[s*.19,1.38,-.01],[s*.228,1.25,-.012],[s*.25,1.11,-.006],[s*.278,.98,.01],[s*.305,.85,.024]],.0042,.0022);
+ var trunk=[s*.058,.945,-.064];
+ [[VY[22],zAt(VY[22])],[VY[23],zAt(VY[23])],[.985,-.048],[.96,-.05]].forEach(function(r){tube(nerves,[[s*.014,r[0],r[1]],[s*.036,r[0]-.032,r[1]-.012],trunk],.0034)});
+ tube(nerves,[trunk,[s*.086,.89,-.068],[s*.093,.78,-.046],[s*.096,.64,-.038],[s*.096,.52,-.034]],.0085,.0062);
+ tube(nerves,[[s*.096,.52,-.034],[s*.092,.36,-.04],[s*.096,.14,-.024],[s*.106,.05,.04]],.005,.0025);
+ tube(nerves,[[s*.096,.52,-.034],[s*.124,.45,-.012],[s*.128,.27,.008],[s*.112,.09,.012]],.0038,.002)});
+
+/* skin: smooth union of simple shapes, mirrored on x */
+function cap(x,y,z,a,b,ra,rb){var dx=b[0]-a[0],dy=b[1]-a[1],dz=b[2]-a[2],t=cl(((x-a[0])*dx+(y-a[1])*dy+(z-a[2])*dz)/(dx*dx+dy*dy+dz*dz));return Math.hypot(x-a[0]-dx*t,y-a[1]-dy*t,z-a[2]-dz*t)-ra-(rb-ra)*t}
+function ell(x,y,z,c,r){var a=(x-c[0])/r[0],b=(y-c[1])/r[1],d=(z-c[2])/r[2],k=Math.sqrt(a*a+b*b+d*d),l=Math.hypot(a/r[0],b/r[1],d/r[2]);return k*(k-1)/(l||1e-6)}
+function mix(a,b,k){var h=Math.max(k-Math.abs(a-b),0)/k;return Math.min(a,b)-h*h*k*.25}
+function body(x,y,z){x=Math.abs(x);
+ var t=ell(x,y,z,[0,1.655,.008],[.078,.105,.092]);
+ t=mix(t,cap(x,y,z,[0,1.47,-.004],[0,1.59,.004],.052,.047),.035);
+ if(y>.8&&y<1.53){t=mix(t,ell(x,y,z,[0,1.31,-.004],[.155,.17,.108]),.05);
+  t=mix(t,cap(x,y,z,[.03,1.21,0],[.03,1.05,0],.098,.096),.07);
+  t=mix(t,ell(x,y,z,[0,.985,-.006],[.156,.12,.104]),.065);
+  t=mix(t,ell(x,y,z,[.072,.935,-.038],[.085,.095,.078]),.04);
+  t=mix(t,cap(x,y,z,[.035,1.465,-.012],[.175,1.405,-.006],.05,.052),.055)}
+ if(y<1){var l=cap(x,y,z,[.082,.93,-.002],[.095,.53,0],.08,.046);
+  l=mix(l,cap(x,y,z,[.095,.53,0],[.102,.09,-.012],.047,.027),.02);
+  l=mix(l,cap(x,y,z,[.097,.43,-.014],[.099,.3,-.014],.048,.034),.03);
+  l=mix(l,cap(x,y,z,[.103,.042,-.022],[.112,.028,.105],.034,.026),.025);
+  t=mix(t,l,.03)}
+ if(x>.11&&y>.7){var a=cap(x,y,z,[.19,1.39,-.006],[.238,1.14,-.008],.049,.035);
+  a=mix(a,cap(x,y,z,[.238,1.14,-.008],[.298,.88,.018],.037,.022),.018);
+  a=mix(a,ell(x,y,z,[.313,.815,.026],[.026,.062,.019]),.02);
+  t=mix(t,a,.022)}
+ return t}
+function makeSkin(done){
+ var d=.013,X0=-.371,Y0=-.02,Z0=-.156,nx=58,ny=142,nz=25,F=new Float32Array(nx*ny*nz),j=0;
+ function idx(i,j,k){return i+nx*(j+ny*k)}
+ function slice(){var end=Math.min(ny,j+8),i,k;for(;j<end;j++)for(k=0;k<nz;k++)for(i=0;i<nx;i++)F[idx(i,j,k)]=body(X0+i*d,Y0+j*d,Z0+k*d);
+  if(j<ny)setTimeout(slice,4);else setTimeout(net,4)}
+ function net(){var m={v:[],i:[]},at=new Int32Array(nx*ny*nz).fill(-1),i,j,k,c,e=.004;
+  var E=[[0,1],[2,3],[4,5],[6,7],[0,2],[1,3],[4,6],[5,7],[0,4],[1,5],[2,6],[3,7]];
+  for(k=0;k<nz-1;k++)for(j=0;j<ny-1;j++)for(i=0;i<nx-1;i++){var v=[],neg=0;for(c=0;c<8;c++){v[c]=F[idx(i+(c&1),j+(c>>1&1),k+(c>>2))];if(v[c]<0)neg++}
+   if(!neg||neg===8)continue;var p=[0,0,0],n=0;
+   E.forEach(function(q){var a=q[0],b=q[1];if((v[a]<0)===(v[b]<0))return;var t=v[a]/(v[a]-v[b]);
+    p[0]+=(a&1)+((b&1)-(a&1))*t;p[1]+=(a>>1&1)+((b>>1&1)-(a>>1&1))*t;p[2]+=(a>>2)+((b>>2)-(a>>2))*t;n++});
+   var P=[X0+(i+p[0]/n)*d,Y0+(j+p[1]/n)*d,Z0+(k+p[2]/n)*d];
+   at[idx(i,j,k)]=vert(m,P,norm([body(P[0]+e,P[1],P[2])-body(P[0]-e,P[1],P[2]),body(P[0],P[1]+e,P[2])-body(P[0],P[1]-e,P[2]),body(P[0],P[1],P[2]+e)-body(P[0],P[1],P[2]-e)]))}
+  function quad(a,b,c,e){if(a<0||b<0||c<0||e<0)return;m.i.push(a,b,c,a,c,e)}
+  for(k=1;k<nz-1;k++)for(j=1;j<ny-1;j++)for(i=1;i<nx-1;i++){var s=F[idx(i,j,k)]<0;
+   if(s!==(F[idx(i+1,j,k)]<0))quad(at[idx(i,j-1,k-1)],at[idx(i,j,k-1)],at[idx(i,j,k)],at[idx(i,j-1,k)]);
+   if(s!==(F[idx(i,j+1,k)]<0))quad(at[idx(i-1,j,k-1)],at[idx(i,j,k-1)],at[idx(i,j,k)],at[idx(i-1,j,k)]);
+   if(s!==(F[idx(i,j,k+1)]<0))quad(at[idx(i-1,j-1,k)],at[idx(i,j-1,k)],at[idx(i,j,k)],at[idx(i-1,j,k)])}
+  done(m)}
+ slice()}
+
+/* drawing */
+var prog,U={};
+var VS='attribute vec3 p,n;attribute float s;uniform mat4 M;uniform vec3 eye;varying vec3 P,N,E;varying float S;void main(){P=p;N=n;E=eye-p;S=s;gl_Position=M*vec4(p,1.);}';
+var FS='precision mediump float;varying vec3 P,N,E;varying float S;uniform vec4 w;uniform float kind,t,show;'
++'float seg(vec3 a,vec3 b,float r){vec3 d=b-a;float h=clamp(dot(P-a,d)/dot(d,d),0.,1.);return 1.-smoothstep(r*.45,r,length(P-a-d*h));}'
++'void main(){vec3 n=normalize(N),v=normalize(E);float f=dot(n,v);vec3 key=normalize(vec3(.55,.5,-.65));float dif=max(dot(n,key),0.);'
++'float hot=max(max(w.x*seg(vec3(0.,1.46,-.03),vec3(0.,1.56,-.02),.085),w.y*seg(vec3(0.,1.23,-.065),vec3(0.,1.36,-.07),.105)),max(w.z*seg(vec3(0.,1.04,-.03),vec3(0.,1.11,-.03),.1),w.a*seg(vec3(-.055,.95,-.06),vec3(-.097,.45,-.035),.085)));'
++'if(kind>1.5&&abs(P.x)>.035&&P.y>.8&&(P.y>1.2||abs(P.x)>.2))hot=max(hot,w.x);'
++'if(kind>.5&&kind<1.5&&P.y<.9)hot=0.;'
++'vec3 H=vec3(1.,.43,.27);'
++'if(kind<.5){if(f<0.)discard;float rim=pow(1.-f,2.4);vec3 c=vec3(.5,.8,.95)*(.025+.1*dif+.62*rim)+H*hot*(.1+.3*rim);gl_FragColor=vec4(c*show,min(1.,(.05+.55*rim+.2*hot))*show);return;}'
++'float rim=pow(1.-abs(f),2.);vec3 base=kind<1.5?vec3(.86,.9,.88):vec3(1.,.78,.3);'
++'vec3 c=base*(.34+.66*dif)+vec3(.3,.55,.7)*rim*.6;c=mix(c,H*(.62+.55*dif)+rim*.3,hot);'
++'if(kind>1.5){c*=.82+.5*hot;float q=fract(S*3.2-t*1.6);c+=vec3(1.,.95,.75)*(.2+hot)*smoothstep(.68,1.,q)*step(0.,t);}else c+=vec3(1.,.75,.55)*hot*.7*smoothstep(.55,1.,sin(P.y*55.+t*9.))*step(0.,t);'
++'gl_FragColor=vec4(c,1.);}';
+function sh(type,src){var s=gl.createShader(type);gl.shaderSource(s,src);gl.compileShader(s);gl.attachShader(prog,s)}
+function upload(m,kind){var vb=gl.createBuffer(),ib=gl.createBuffer(),big=m.v.length/7>65535;if(big&&!gl.getExtension('OES_element_index_uint'))return null;
+ gl.bindBuffer(gl.ARRAY_BUFFER,vb);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array(m.v),gl.STATIC_DRAW);
+ gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,ib);gl.bufferData(gl.ELEMENT_ARRAY_BUFFER,big?new Uint32Array(m.i):new Uint16Array(m.i),gl.STATIC_DRAW);
+ return{vb:vb,ib:ib,n:m.i.length,type:big?gl.UNSIGNED_INT:gl.UNSIGNED_SHORT,kind:kind}}
+function draw(o){gl.bindBuffer(gl.ARRAY_BUFFER,o.vb);gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,o.ib);
+ gl.vertexAttribPointer(U.p,3,gl.FLOAT,false,28,0);gl.vertexAttribPointer(U.n,3,gl.FLOAT,false,28,12);gl.vertexAttribPointer(U.s,1,gl.FLOAT,false,28,24);
+ gl.uniform1f(U.kind,o.kind);gl.drawElements(gl.TRIANGLES,o.n,o.type,0)}
+var M=null;
+function project(p){var x=M[0]*p[0]+M[4]*p[1]+M[8]*p[2]+M[12],y=M[1]*p[0]+M[5]*p[1]+M[9]*p[2]+M[13],w=M[3]*p[0]+M[7]*p[1]+M[11]*p[2]+M[15];return[(x/w+1)*W/2,(1-y/w)*H/2]}
+function ask(){if(gl&&!lost&&!raf)raf=requestAnimationFrame(frame)}
+function frame(now){raf=0;if(lost)return;var dt=Math.min(50,now-last||16.7);last=now;
+ var r=stage.getBoundingClientRect(),dpr=Math.min(devicePixelRatio||1,1.6);W=r.width;H=r.height;
+ if(cv.width!==Math.round(W*dpr)||cv.height!==Math.round(H*dpr)){cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr)}
+ var g=goal,moving=false;
+ if(!cur)cur={t:g.t.slice(),h:g.h*(calm?1:1.12),y:g.y-(calm?0:1.9),r:g.r.slice(),w:g.w.slice(),show:calm?1:0};
+ var k=calm?1:1-Math.pow(.88,dt/16.7);
+ function ease(a,b){var v=a+(b-a)*k;if(Math.abs(b-v)>.0008)moving=true;else v=b;return v}
+ cur.t=cur.t.map(function(v,i){return ease(v,g.t[i])});cur.r=cur.r.map(function(v,i){return ease(v,g.r[i])});cur.w=cur.w.map(function(v,i){return ease(v,g.w[i])});
+ cur.h=ease(cur.h,g.h);cur.y=ease(cur.y,g.y+userYaw);cur.show=skin?ease(cur.show,1):0;
+ var R=cur.r,fh=2*Math.tan(.26),rh=Math.max(60,R[3]-R[1]),rw=Math.max(60,R[2]-R[0]);
+ var dist=Math.max(cur.h*H/rh,cur.h*(zone<0?.45:.6)*H/rw)/fh;
+ var eye=[cur.t[0]+Math.sin(cur.y)*dist,cur.t[1]+.04,-Math.cos(cur.y)*dist];
+ var f=norm(sub(cur.t,eye)),s=norm(cross(f,[0,1,0])),u=cross(s,f);
+ var F=1/Math.tan(.26),ax=F*H/W,ox=(R[0]+R[2])/W-1,oy=1-(R[1]+R[3])/H,near=.05,far=20,A=(far+near)/(near-far),B=2*far*near/(near-far);
+ var tx=-(s[0]*eye[0]+s[1]*eye[1]+s[2]*eye[2]),ty=-(u[0]*eye[0]+u[1]*eye[1]+u[2]*eye[2]),tz=f[0]*eye[0]+f[1]*eye[1]+f[2]*eye[2];
+ var V=[[s[0],s[1],s[2],tx],[u[0],u[1],u[2],ty],[-f[0],-f[1],-f[2],tz],[0,0,0,1]],P=[[ax,0,-ox,0],[0,F,-oy,0],[0,0,A,B],[0,0,-1,0]];
+ M=new Float32Array(16);for(var i=0;i<4;i++)for(var j=0;j<4;j++){var q=0;for(var n=0;n<4;n++)q+=P[i][n]*V[n][j];M[j*4+i]=q}
+ gl.viewport(0,0,cv.width,cv.height);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
+ var age=(now-pulseAt)/1000,pulsing=!calm&&zone>=0&&age<3.5;
+ gl.uniformMatrix4fv(U.M,false,M);gl.uniform3fv(U.eye,eye);gl.uniform4fv(U.w,cur.w);gl.uniform1f(U.t,pulsing?age:-1);gl.uniform1f(U.show,cur.show);
+ gl.enable(gl.DEPTH_TEST);gl.depthMask(true);gl.disable(gl.BLEND);opaque.forEach(draw);
+ if(skin){gl.enable(gl.BLEND);gl.blendFunc(gl.ONE,gl.ONE);gl.depthMask(false);draw(skin);gl.depthMask(true)}
+ spots.forEach(function(e,n){var q=project(ANCH[n]);e.classList.toggle('lf',zone<0?n%2===1:q[0]>W-180);e.style.transform='translate('+q[0].toFixed(1)+'px,'+q[1].toFixed(1)+'px)'});
+ hd.classList.add('live');
+ if(moving||pulsing)ask()}
+
+function init(){prog=gl.createProgram();sh(gl.VERTEX_SHADER,VS);sh(gl.FRAGMENT_SHADER,FS);gl.linkProgram(prog);
+ if(!gl.getProgramParameter(prog,gl.LINK_STATUS))return false;
+ gl.useProgram(prog);['p','n','s'].forEach(function(a){U[a]=gl.getAttribLocation(prog,a);gl.enableVertexAttribArray(U[a])});
+ ['M','eye','w','kind','t','show'].forEach(function(u){U[u]=gl.getUniformLocation(prog,u)});
+ opaque=[upload(bones,1),upload(nerves,2)];return true}
+if(gl&&init()){
+ setTimeout(function(){makeSkin(function(m){skinMesh=m;if(lost)return;skin=upload(m,0);stage.dataset.skin=skin?'1':'0';ask()})},200);
+ cv.addEventListener('webglcontextlost',function(e){e.preventDefault();lost=true});
+ cv.addEventListener('webglcontextrestored',function(){lost=false;init();if(skinMesh)skin=upload(skinMesh,0);ask()});
+ /* drag to turn (vertical swipes still scroll), tap the body to open a region */
+ var down=null;
+ cv.addEventListener('pointerdown',function(e){down={x:e.clientX,y:e.clientY,yaw:userYaw,moved:false}});
+ addEventListener('pointermove',function(e){if(!down)return;var dx=e.clientX-down.x;if(Math.abs(dx)>6){down.moved=true;userYaw=down.yaw-dx*.012;ask()}});
+ addEventListener('pointercancel',function(){down=null});
+ addEventListener('pointerup',function(e){if(!down)return;var d=down;down=null;if(d.moved||Math.abs(e.clientY-d.y)>8||!M)return;
+  var r=stage.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top,best=-1,bd=60;
+  ANCH.forEach(function(a,n){var q=project(a),l=Math.hypot(q[0]-x,q[1]-y);if(l<bd){bd=l;best=n}});
+  if(best>=0)go(best)});
+}else{gl=null;hd.classList.add('nogl')}
+$$('.stage .spine .z').forEach(function(g){g.addEventListener('click',function(){go(+g.dataset.z)})});
+addEventListener('scroll',aim,{passive:true});addEventListener('resize',aim);
+$('.lang').addEventListener('click',function(){setTimeout(aim,0)});
+if(document.fonts)document.fonts.ready.then(aim);aim();
+})();
+
+})();
+</script>
+</body>
+</html>
